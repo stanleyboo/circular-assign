@@ -1,0 +1,41 @@
+{
+  "name": "circular-assign",
+  "version": "1.0.0",
+  "description": "Generate circular assignments for Secret Santa, gift exchanges, and bracelet swaps. Supports exclusions.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "type": "module",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "node --test dist/index.test.js",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "keywords": [
+    "secret-santa",
+    "gift-exchange",
+    "circular",
+    "assignment",
+    "matching",
+    "bracelet-swap",
+    "hamiltonian-cycle"
+  ],
+  "author": "Stanley Thompson <stanleyboo@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/stanleyboo/circular-assign"
+  },
+  "devDependencies": {
+    "@types/node": "^25.2.3",
+    "typescript": "^5.7.0"
+  }
+}
